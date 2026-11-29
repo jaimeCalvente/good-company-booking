@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#fbf8ef">
+<title>Manage a booking · Good Company</title>
+<link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/static/training.css">
+<script type="module" src="/static/manage.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="demo-bar"><span>Independent portfolio concept</span><span>Fictional business · Sample details only</span></div>
+<header class="site-header wrap">
+  <a class="wordmark" href="/" aria-label="Good Company home">good<br>company<span class="wordmark-period">.</span></a>
+  <p class="brand-note">Dog training.<br>For the outside world.</p>
+  <nav aria-label="Main navigation"><a href="/#sessions">Sessions</a><a href="/#approach">The approach</a><a class="nav-cta" href="/book">Book a session</a></nav>
+</header>
+<main id="main">
+  <div class="training-banner"><div class="wrap">
+    <p class="eyebrow">Good Company dog training</p><h1>Your booking.</h1><p>Check the details, move to a different time, or cancel.</p>
+  </div></div>
+  <div class="wrap booking-layout">
+    <aside class="booking-aside">
+      <p class="eyebrow">Booking details</p><h2 id="service-title">Find your session</h2>
+      <dl class="booking-summary" id="summary"></dl>
+      <button class="sample-button" id="mail-check" type="button" hidden>Refresh confirmation status</button>
+    </aside>
+    <section class="training-form">
+      <form id="find-form">
+        <div class="form-field"><label for="link">Your private booking link</label><input id="link" name="link" required autocomplete="off" maxlength="250"><p class="field-help">Paste the link from your local confirmation email.</p></div>
+        <button class="button" type="submit">Open booking</button>
+      </form>
+      <div id="actions" hidden>
+        <form id="move-form">
+          <div class="form-heading"><h3>Find a different time</h3></div>
+          <p class="field-help">Your current time stays booked until a new time is confirmed.</p>
+          <div class="field-grid">
+            <div class="form-field"><label for="date">New date</label><input id="date" name="date" type="date" required></div>
+            <div class="form-field"><label for="slot">Available times</label><select id="slot" name="start" required></select></div>
+          </div>
+          <p id="slot-status" class="field-help" role="status"></p>
+          <button class="button" type="submit">Save new time</button>
+        </form>
+        <div class="danger-zone"><button class="button button-secondary" id="cancel-open" type="button">Cancel appointment</button></div>
+      </div>
+      <div id="manage-status" class="form-status" role="status" tabindex="-1" hidden></div>
+    </section>
+  </div>
+</main>
+<dialog id="cancel-dialog" aria-labelledby="cancel-title">
+  <form method="dialog">
+    <h2 id="cancel-title">Cancel this appointment?</h2>
+    <p>We’ll release your time and send a cancellation to the local test inbox.</p>
+    <div class="button-row"><button class="button button-secondary" autofocus>Keep appointment</button><button class="button" value="cancel">Confirm cancellation</button></div>
+  </form>
+</dialog>
+<footer class="workflow-footer"><div class="wrap"><span>Good Company / A fictional studio</span><a href="/guides/booking-policy">Booking and changes</a></div></footer>
+</body>
+</html>

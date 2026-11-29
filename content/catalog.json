@@ -1,0 +1,5 @@
+[
+  {"id":"consultation","name":"First consultation","duration":30,"buffer":0,"format":"Online","price_cents":3500,"prerequisite":"No prerequisite. Have one training goal in mind."},
+  {"id":"puppy","name":"Puppy foundations","duration":60,"buffer":15,"format":"Individual, in person","price_cents":7500,"prerequisite":"Bring your dog’s usual rewards and a lead or harness."},
+  {"id":"walks","name":"Everyday walks","duration":45,"buffer":15,"format":"Individual, in person","price_cents":6000,"prerequisite":"Bring your dog’s usual rewards and a lead or harness."}
+]

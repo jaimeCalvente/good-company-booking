@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#fbf8ef">
+<title>Trainer schedule · Good Company</title>
+<link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/static/training.css">
+<script type="module" src="/static/trainer.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="demo-bar"><span>Independent portfolio concept</span><span>Fictional business · Sample details only</span></div>
+<header class="site-header wrap">
+  <a class="wordmark" href="/" aria-label="Good Company home">good<br>company<span class="wordmark-period">.</span></a>
+  <p class="brand-note">Dog training.<br>For the outside world.</p>
+  <nav aria-label="Main navigation"><a href="/#sessions">Sessions</a><a href="/#approach">The approach</a><a class="nav-cta" href="/book">Customer booking</a></nav>
+</header>
+<main id="main">
+  <div class="training-banner"><div class="wrap">
+    <p class="eyebrow">Trainer access</p><h1>Studio diary.</h1><p>Review sessions and reserve time away from bookings.</p>
+  </div></div>
+  <div class="wrap booking-layout trainer-layout">
+    <aside class="booking-aside">
+      <form id="trainer-login">
+        <div class="form-field"><label for="key">Trainer access key</label><input id="key" name="key" type="password" autocomplete="off" maxlength="150" required></div>
+        <button class="button" type="submit">Open schedule</button>
+      </form>
+      <div id="trainer-tools" hidden>
+        <form id="range-form">
+          <div class="form-heading"><h3>Schedule dates</h3></div>
+          <div class="field-grid"><div class="form-field"><label for="first">From</label><input id="first" name="first" type="date" required></div><div class="form-field"><label for="last">Through</label><input id="last" name="last" type="date" required></div></div>
+          <button class="button button-secondary" type="submit">Refresh schedule</button>
+        </form>
+        <form id="block-form">
+          <div class="form-heading"><h3>Block time</h3></div>
+          <p class="field-help">Enter times in Berlin local time.</p>
+          <div class="form-field"><label for="start">Start</label><input id="start" name="start" type="datetime-local" required></div>
+          <div class="form-field"><label for="end">End</label><input id="end" name="end" type="datetime-local" required></div>
+          <div class="form-field"><label for="label">Label</label><input id="label" name="label" minlength="2" maxlength="80" required placeholder="e.g. Studio closed"></div>
+          <button class="button" type="submit">Block time</button>
+        </form>
+        <button class="sample-button sign-out" type="button" id="signout">Lock schedule</button>
+      </div>
+    </aside>
+    <section class="training-form" aria-labelledby="schedule-title">
+      <div class="form-heading"><h3 id="schedule-title">Sessions and blocked time</h3></div>
+      <div id="trainer-status" class="form-status" role="status" tabindex="-1" hidden></div>
+      <div id="schedule"><p>Enter the trainer access key to view the diary.</p></div>
+    </section>
+  </div>
+</main>
+<footer class="workflow-footer"><div class="wrap"><span>Good Company / A fictional studio</span><a href="/">Back to Good Company</a></div></footer>
+</body>
+</html>

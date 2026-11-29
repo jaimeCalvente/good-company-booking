@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#fbf8ef">
+<title>Book a session · Good Company</title>
+<link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/static/training.css">
+<script type="module" src="/static/book.js"></script><script type="module" src="/static/widget.js"></script>
+</head>
+<body class="booking-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="demo-bar"><span>Independent portfolio concept</span><span>Fictional business · Sample details only</span></div>
+<header class="site-header wrap">
+  <a class="wordmark" href="/" aria-label="Good Company home">good<br>company<span class="wordmark-period">.</span></a>
+  <p class="brand-note">Dog training.<br>For the outside world.</p>
+  <nav aria-label="Main navigation"><a href="/#sessions">Sessions</a><a href="/#approach">The approach</a><a class="nav-cta" href="/manage">Manage a booking</a></nav>
+</header>
+<main id="main">
+  <div class="training-banner"><div class="wrap">
+    <h1>Book a session.</h1>
+    <p>Choose a session, find a time, and tell us about your dog.</p><button type="button" class="guide-launcher" aria-haspopup="dialog" hidden>Ask the training guide</button>
+  </div></div>
+  <div class="wrap booking-layout">
+    <aside class="booking-aside">
+      <h2 id="service-title">Choose a session</h2>
+      <p class="service-facts" id="service-facts"></p>
+      <p id="service-requirement"></p>
+      <p class="booking-policy"><a href="/guides/booking-policy" target="_blank" rel="noopener">Booking and changes</a><br>Times shown in Berlin time. Fictional rates. No payment collected.</p>
+    </aside>
+    <form class="training-form" id="booking-form">
+      <fieldset id="booking-fields" disabled>
+        <legend class="form-legend">Session &amp; time</legend>
+        <div class="form-field"><label for="service">Session</label><select id="service" name="service" required></select></div>
+        <div class="form-field"><label for="date">Date</label><input id="date" name="date" type="date" required></div>
+        <div class="form-field"><label for="slot">Available times</label><select id="slot" name="start" required><option value="">Choose a date to see times</option></select></div>
+        <p id="slot-status" class="field-help" role="status"></p>
+        <div class="form-heading"><h3>About you and your dog</h3><button class="sample-button" type="button" id="sample">Use sample details</button></div>
+        <div class="field-grid">
+          <div class="form-field"><label for="owner">Your name</label><input id="owner" name="owner" required minlength="2" maxlength="80" autocomplete="off"></div>
+          <div class="form-field"><label for="email">Fictional email</label><input id="email" name="email" type="email" required maxlength="160" autocomplete="off" placeholder="you@good-company.test"></div>
+          <div class="form-field"><label for="dog">Dog’s name</label><input id="dog" name="dog" required maxlength="60"></div>
+          <div class="form-field"><label for="age">Dog’s age</label><input id="age" name="age" required maxlength="60" placeholder="e.g. 14 months"></div>
+        </div>
+        <div class="form-field"><label for="goal">What would you like to work on?</label><textarea id="goal" name="goal" required minlength="8" maxlength="600" rows="3"></textarea></div>
+        <button class="button submit-button" type="submit">Confirm appointment</button>
+        <p class="field-help">Use made-up details and a .test email. Confirmation goes to the local test inbox.</p>
+      </fieldset>
+      <div id="booking-status" class="form-status" role="status" tabindex="-1" hidden></div>
+    </form>
+  </div>
+</main>
+<footer class="workflow-footer"><div class="wrap"><span>Good Company / A fictional studio</span><a href="/trainer">Trainer schedule</a></div></footer>
+</body>
+</html>
