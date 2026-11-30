@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2d5be3">
+  <title>Book a session – Good Company</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="module" src="/static/book.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="demo-strip">Demo website for a fictional dog trainer. Bookings only reach a local test inbox.</p>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="/"><img src="/assets/mark.svg" alt="" width="34" height="34"><span>Good Company<small>Dog training in Berlin</small></span></a>
+      <nav aria-label="Main navigation"><a href="/#sessions">Sessions</a><a href="/#how">How it works</a><a href="/manage">My booking</a></nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap page">
+    <h1>Book a session</h1>
+    <form id="booking-form" class="booking-form">
+      <fieldset id="booking-fields" disabled>
+        <section class="step" aria-labelledby="step-session">
+          <h2 id="step-session"><span class="step-no" aria-hidden="true">1</span>Choose a session</h2>
+          <div class="service-options" id="service-options"></div>
+        </section>
+
+        <section class="step" aria-labelledby="step-time">
+          <h2 id="step-time"><span class="step-no" aria-hidden="true">2</span>Pick a day and time</h2>
+          <div class="when">
+            <div id="calendar"></div>
+            <div class="times">
+              <h3 id="times-title">Free times</h3>
+              <div id="times" class="time-grid" role="radiogroup" aria-labelledby="times-title"></div>
+              <p id="slot-status" class="hint" role="status"></p>
+              <p class="hint">All times are Berlin time.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="step" aria-labelledby="step-details">
+          <div class="step-heading">
+            <h2 id="step-details"><span class="step-no" aria-hidden="true">3</span>About you and your dog</h2>
+            <button class="text-button" type="button" id="sample">Fill in sample details</button>
+          </div>
+          <div class="details">
+            <div class="fields">
+              <div class="field-pair">
+                <div class="field"><label for="owner">Your name</label><input id="owner" name="owner" required minlength="2" maxlength="80" autocomplete="name"></div>
+                <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required maxlength="160" autocomplete="off" aria-describedby="email-hint"><p class="hint" id="email-hint">This demo only accepts addresses ending in .test.</p></div>
+              </div>
+              <div class="field-pair">
+                <div class="field"><label for="dog">Dog's name</label><input id="dog" name="dog" required maxlength="60"></div>
+                <div class="field"><label for="age">Dog's age</label><input id="age" name="age" required maxlength="60" placeholder="for example 14 months"></div>
+              </div>
+              <div class="field"><label for="goal">What would you like to work on?</label><textarea id="goal" name="goal" required minlength="8" maxlength="600" rows="4"></textarea></div>
+            </div>
+            <aside class="summary" aria-labelledby="summary-title">
+              <h3 id="summary-title">Your booking</h3>
+              <div id="summary" aria-live="polite"></div>
+              <button class="button button-wide" type="submit">Confirm booking</button>
+            </aside>
+          </div>
+        </section>
+      </fieldset>
+      <div id="booking-status" class="form-status" role="status" tabindex="-1" hidden></div>
+    </form>
+    <section id="confirmation" class="confirmation" tabindex="-1" hidden aria-label="Booking confirmation"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p><strong>Good Company</strong><br>Dog training in Berlin</p>
+      <nav aria-label="Footer"><a href="/manage">Change or cancel a booking</a><a href="/guides/booking-policy">Booking and changes</a><a href="/trainer">Trainer login</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

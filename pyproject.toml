@@ -1,0 +1,20 @@
+[project]
+name = "good-company-booking"
+version = "0.1.0"
+description = "Mobile booking, rescheduling, trainer diary and reminders for a dog trainer"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi==0.165.0",
+    "uvicorn==0.54.0",
+    "email-validator==2.4.0",
+    "langchain-core==1.8.5",
+    "langgraph==1.2.24",
+    "langchain-ollama==1.2.0",
+    "tzdata==2026.6",
+]
+
+[dependency-groups]
+dev = [
+    "httpx==0.28.1",
+    "ruff==0.17.3",
+]

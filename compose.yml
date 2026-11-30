@@ -1,0 +1,39 @@
+name: good-company-booking
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:${GC_PORT:-8101}:8101"
+    environment:
+      GC_DATA: /data
+      GC_PUBLIC_URL: "http://127.0.0.1:${GC_PORT:-8101}"
+      GC_SMTP_HOST: mail
+      GC_SMTP_PORT: 1025
+      GC_TRAINER_KEY: "${GC_TRAINER_KEY:-good-company-demo}"
+      GC_GOOGLE_CALENDAR_ID: "${GC_GOOGLE_CALENDAR_ID:-}"
+      GC_GOOGLE_CLIENT_ID: "${GC_GOOGLE_CLIENT_ID:-}"
+      GC_GOOGLE_CLIENT_SECRET: "${GC_GOOGLE_CLIENT_SECRET:-}"
+      GC_GOOGLE_REFRESH_TOKEN: "${GC_GOOGLE_REFRESH_TOKEN:-}"
+      GC_MODEL_URL: "${GC_MODEL_URL:-http://host.docker.internal:11434}"
+      GC_EMBED_MODEL: "${GC_EMBED_MODEL:-embeddinggemma:300m}"
+      GC_CHAT_MODEL: "${GC_CHAT_MODEL:-qwen3.5:4b}"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - app-data:/data
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      - mail
+  mail:
+    image: axllent/mailpit:v1.27.11
+    ports:
+      - "127.0.0.1:${GC_MAIL_UI_PORT:-8127}:8025"
+    environment:
+      MP_MAX_MESSAGES: 250
+      MP_DATABASE: /mail/mailpit.db
+    volumes:
+      - mail-data:/mail
+volumes:
+  app-data:
+  mail-data:

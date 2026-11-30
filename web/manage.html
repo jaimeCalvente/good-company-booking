@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2d5be3">
+  <title>Your booking – Good Company</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="module" src="/static/manage.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="demo-strip">Demo website for a fictional dog trainer. Bookings only reach a local test inbox.</p>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="/"><img src="/assets/mark.svg" alt="" width="34" height="34"><span>Good Company<small>Dog training in Berlin</small></span></a>
+      <nav aria-label="Main navigation"><a href="/#sessions">Sessions</a><a href="/#how">How it works</a><a class="button button-small" href="/book">Book a session</a></nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap page">
+    <h1>Your booking</h1>
+
+    <form id="find-form" class="find-form">
+      <div class="field"><label for="link">Private booking link</label><input id="link" name="link" required autocomplete="off" maxlength="250" aria-describedby="link-hint"><p class="hint" id="link-hint">Paste the link from your confirmation email.</p></div>
+      <button class="button" type="submit">Open booking</button>
+    </form>
+    <div id="manage-status" class="form-status" role="status" tabindex="-1" hidden></div>
+
+    <div id="booking" class="manage" hidden>
+      <section class="booking-card" aria-labelledby="service-title">
+        <p class="booking-state" id="booking-state"></p>
+        <h2 id="service-title"></h2>
+        <p class="lead" id="booking-when"></p>
+        <dl class="facts" id="summary"></dl>
+        <button class="text-button" id="mail-check" type="button">Check email status again</button>
+      </section>
+
+      <div id="actions">
+        <form id="move-form" class="step" aria-labelledby="move-title">
+          <h2 id="move-title">Move to another time</h2>
+          <p class="hint">Your current time stays booked until you save a new one.</p>
+          <div class="when">
+            <div id="calendar"></div>
+            <div class="times">
+              <h3 id="times-title">Free times</h3>
+              <div id="times" class="time-grid" role="radiogroup" aria-labelledby="times-title"></div>
+              <p id="slot-status" class="hint" role="status"></p>
+            </div>
+          </div>
+          <button class="button" type="submit">Save new time</button>
+        </form>
+        <div class="cancel-row">
+          <p>Can’t make it at all?</p>
+          <button class="button button-danger" id="cancel-open" type="button">Cancel booking</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="cancel-dialog" aria-labelledby="cancel-title">
+    <form method="dialog">
+      <h2 id="cancel-title">Cancel this booking?</h2>
+      <p>The time becomes free for other people and you’ll get a cancellation email.</p>
+      <div class="button-row"><button class="button button-quiet" autofocus>Keep booking</button><button class="button button-danger" value="cancel">Cancel booking</button></div>
+    </form>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p><strong>Good Company</strong><br>Dog training in Berlin</p>
+      <nav aria-label="Footer"><a href="/book">Book a session</a><a href="/guides/booking-policy">Booking and changes</a><a href="/trainer">Trainer login</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
