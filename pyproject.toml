@@ -5,7 +5,7 @@ description = "Mobile booking, rescheduling, trainer diary and reminders for a d
 requires-python = ">=3.14"
 dependencies = [
     "fastapi==0.165.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
     "email-validator==2.4.0",
     "langchain-core==1.8.5",
     "langgraph==1.2.24",
@@ -15,6 +15,6 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "httpx==0.28.1",
-    "ruff==0.17.3",
+    "httpx==0.29.0",
+    "ruff==0.17.6",
 ]
