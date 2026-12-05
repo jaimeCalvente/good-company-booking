@@ -149,3 +149,11 @@ There are 14 tests. They cover two clients competing for one slot, ownership che
 - Google Calendar sync is tested against a simulated API. A live run needs your own Google Cloud project, OAuth client and refresh token ([setup](docs/google-calendar.md)). An event added in Google between the availability check and the booking can still overlap, because Google has no atomic reserve.
 - The guide assistant needs a local Ollama with both models pulled, and its answers are only as good as the model.
 - The trainer diary uses one shared key, and rate limits are held in memory per process. Behind a reverse proxy, enable forwarded headers so the limits apply per visitor.
+
+## Licence
+
+Proprietary, all rights reserved. Use requires a written licence agreement ([LICENSE](LICENSE)).
+
+The stock photograph is used under the Unsplash License ([credit and terms](web/assets/CREDITS.md)).
+
+[Third-party licence audit](docs/third-party-licences.md)
